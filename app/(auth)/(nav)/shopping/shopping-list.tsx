@@ -27,7 +27,7 @@ const MANUAL_GROUPS = ["Produce", "Dry goods", "Cold & dairy", "Oils & condiment
 
 const ManualSchema = z.object({
   name: z.string().trim().min(1, "Name what you need."),
-  quantity: z.coerce.number().min(0.01, "Must be > 0."),
+  quantity: z.coerce.number<number>().min(0.01, "Must be > 0."),
   unit: z.string().min(1),
   groupName: z.string().min(1),
 });

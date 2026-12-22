@@ -66,7 +66,7 @@ const AddItemSchema = z.object({
   brand: z.string().trim(),
   category: z.string(),
   unit: z.string().min(1),
-  count: z.coerce.number().min(0, "Count must be 0 or more."),
+  count: z.coerce.number<number>().min(0, "Count must be 0 or more."),
   threshold: numericString,
   reorderAmount: numericString,
   roomId: z.string().min(1),

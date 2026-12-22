@@ -76,5 +76,10 @@
     "tsx": "^4.23.16",
     "typescript": "^5.7.2",
     "vitest": "^4.1.5"
+  },
+  "overrides": {
+    "@esbuild-kit/core-utils": {
+      "esbuild": "^0.25.12"
+    }
   }
 }
